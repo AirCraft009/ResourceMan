@@ -1,0 +1,15 @@
+.centerContainer{
+  display: flex;
+  justify-content: center;
+}
+#resourceContainer{
+  display: flex;
+  justify-content: space-evenly;
+}
+.header{
+  color: blueviolet;
+}
+*{
+  font-family: "Geist Pixel", sans-serif;
+}
+
